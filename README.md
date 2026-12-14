@@ -10,7 +10,7 @@
   
   <p>
     <a href="mailto:jimmytrn154@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-jimmytrn154%40gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white"></a>
-    <a href="https://www.linkedin.com/in/chương-trần-anh-6a02b3286/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+    <a href="[https://www.linkedin.com/in/chương-trần-anh-6a02b3286/](https://www.linkedin.com/in/chuong-tran-6a02b3286/)"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   </p>
 </div>
 
