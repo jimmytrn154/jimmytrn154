@@ -13,9 +13,9 @@
 
 ## 👋 About me
 
-I’m Jimmy, a Data Science undergraduate at **VinUniversity**. As a research assistant, I’ve worked on combining mammograms with clinical reports to predict molecular breast cancer subtypes.
+I’m Jimmy, a Data Science undergraduate at **VinUniversity**. My research focuses on **multimodal AI**, especially how models can use text and brain signals to interpret or generate images.
 
-**When does an extra signal actually help a model?** I’ve explored that question with clinical text, brain activity and even disagreement between models.
+As a research assistant, I’ve combined mammograms with clinical reports to predict molecular breast cancer subtypes. With **NEURIM**, I’ve explored how feedback from a viewer’s EEG signals can guide the next image a diffusion model generates.
 
 ## 🔬 Selected research
 
